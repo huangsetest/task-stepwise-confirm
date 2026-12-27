@@ -1,0 +1,7 @@
+# 个人环境文件，不进仓库
+*.zip
+*.bak
+*.bak-*
+_user_meta.json
+.DS_Store
+Thumbs.db
